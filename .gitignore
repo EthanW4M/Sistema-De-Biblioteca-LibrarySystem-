@@ -1,0 +1,5 @@
+# Archivos de dependencias de Composer
+/vendor/
+
+# Archivo de variables de entorno (¡SECRETO!)
+.env

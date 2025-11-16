@@ -1,0 +1,14 @@
+{
+    "name": "ethanw4m/library-mvc",
+    "description": "Sistema para gestión de biblioteca en PHP con arquitectura MVC y paradigma POO.",
+    "type": "project",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

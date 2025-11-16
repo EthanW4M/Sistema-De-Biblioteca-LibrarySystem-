@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    # Activa el motor de reescritura
+    RewriteEngine On
+
+    # Condición: Si el archivo o directorio solicitado NO existe...
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # ...Redirige la petición a index.php, pasándole la URL como un parámetro 'url'
+    RewriteRule ^(.*)$ index.php?url=$1 [L,QSA]
+</IfModule>
